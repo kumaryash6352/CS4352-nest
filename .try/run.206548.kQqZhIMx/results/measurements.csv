@@ -1,0 +1,7 @@
+variant,workload,run,elapsed_seconds,exit_status
+cfs,gcc-9.3.0-configure,1,20.85120287999999,0
+cfs,gcc-9.3.0-configure,2,17.430691609999997,0
+cfs,gcc-9.3.0-configure,3,18.654664739999987,0
+nest,gcc-9.3.0-configure,1,18.841490479999976,0
+nest,gcc-9.3.0-configure,2,18.28818960999996,0
+nest,gcc-9.3.0-configure,3,18.274134310000022,0

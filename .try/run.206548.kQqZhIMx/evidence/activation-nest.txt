@@ -1,0 +1,18 @@
+Linux nest-local 5.9.0-nest-qemu+ #2 SMP Fri Nov 6 23:23:07 UTC 2026 x86_64 GNU/Linux
+0-3
+Cpus_allowed_list:	0-3
+reset_expand_mask
+# tracer: function
+#
+# entries-in-buffer/entries-written: 1/1   #P:4
+#
+#                                _-----=> irqs-off
+#                               / _----=> need-resched
+#                              | / _---=> hardirq/softirq
+#                              || / _--=> preempt-depth
+#                              ||| /     delay
+#           TASK-PID     CPU#  ||||   TIMESTAMP  FUNCTION
+#              | |         |   ||||      |         |
+              sh-370     [001] ....    19.181127: reset_expand_mask <-__do_sys_sched_setaffinity
+              sh-370     [001] ....    19.181127: reset_expand_mask <-__do_sys_sched_setaffinity
+ACTIVATION_CHECK_PASSED

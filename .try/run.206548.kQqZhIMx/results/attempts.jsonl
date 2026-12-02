@@ -1,0 +1,10 @@
+{"variant": "cfs", "workload": "gcc-9.3.0-configure", "run": "feasibility", "elapsed_seconds": 21.067158010000014, "exit_status": 0, "valid": true, "log": "cfs-feasibility-8f82b9d3.log"}
+{"variant": "nest", "workload": "gcc-9.3.0-configure", "run": "feasibility", "elapsed_seconds": 22.38070277, "exit_status": 0, "valid": true, "log": "nest-feasibility-5b507c5e.log"}
+{"variant": "cfs", "workload": "gcc-9.3.0-configure", "run": "warmup", "elapsed_seconds": null, "exit_status": 0, "valid": true, "log": "cfs-warmup-62280b43.log"}
+{"variant": "cfs", "workload": "gcc-9.3.0-configure", "run": "1", "elapsed_seconds": 20.85120287999999, "exit_status": 0, "valid": true, "log": "cfs-1-9a831818.log"}
+{"variant": "cfs", "workload": "gcc-9.3.0-configure", "run": "2", "elapsed_seconds": 17.430691609999997, "exit_status": 0, "valid": true, "log": "cfs-2-acf36003.log"}
+{"variant": "cfs", "workload": "gcc-9.3.0-configure", "run": "3", "elapsed_seconds": 18.654664739999987, "exit_status": 0, "valid": true, "log": "cfs-3-592ccebf.log"}
+{"variant": "nest", "workload": "gcc-9.3.0-configure", "run": "warmup", "elapsed_seconds": null, "exit_status": 0, "valid": true, "log": "nest-warmup-0d2e18b9.log"}
+{"variant": "nest", "workload": "gcc-9.3.0-configure", "run": "1", "elapsed_seconds": 18.841490479999976, "exit_status": 0, "valid": true, "log": "nest-1-9c67cd9f.log"}
+{"variant": "nest", "workload": "gcc-9.3.0-configure", "run": "2", "elapsed_seconds": 18.28818960999996, "exit_status": 0, "valid": true, "log": "nest-2-8a414544.log"}
+{"variant": "nest", "workload": "gcc-9.3.0-configure", "run": "3", "elapsed_seconds": 18.274134310000022, "exit_status": 0, "valid": true, "log": "nest-3-55ac768a.log"}

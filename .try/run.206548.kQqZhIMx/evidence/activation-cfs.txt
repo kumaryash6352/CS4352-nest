@@ -1,0 +1,4 @@
+Linux nest-local 5.9.0-cfs-qemu #1 SMP Fri Nov 6 23:20:38 UTC 2026 x86_64 GNU/Linux
+0-3
+Cpus_allowed_list:	0-3
+ACTIVATION_CHECK_PASSED

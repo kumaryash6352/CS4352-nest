@@ -1,0 +1,18 @@
+{
+  "topology": "# The following is the parsable format, which can be fed to other\n# programs. Each different item in every column has an unique ID\n# starting from zero.\n# CPU,Core,Socket,Node\n0,0,0,0\n1,1,0,0\n2,2,1,1\n3,3,1,1\n",
+  "kernel": "5.9.0-nest-qemu+",
+  "variant": "nest",
+  "phase": "feasibility",
+  "command": [
+    "taskset",
+    "-c",
+    "0-3",
+    "./configure",
+    "--disable-multilib",
+    "--enable-checking=release"
+  ],
+  "cpu_possible": "0-3",
+  "memory_bytes": 4129976320,
+  "prepared_sha256": "dc18b0fb78e0d1f21856a357175431ad27aa8f8f12c19c381113be4fc80a6280",
+  "time_utc": "2026-12-02T00:13:20Z"
+}

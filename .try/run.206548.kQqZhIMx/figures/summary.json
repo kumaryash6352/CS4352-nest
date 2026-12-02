@@ -1,0 +1,24 @@
+{
+  "raw_seconds": {
+    "cfs": [
+      20.85120287999999,
+      17.430691609999997,
+      18.654664739999987
+    ],
+    "nest": [
+      18.841490479999976,
+      18.28818960999996,
+      18.274134310000022
+    ]
+  },
+  "median_seconds": {
+    "cfs": 18.654664739999987,
+    "nest": 18.28818960999996
+  },
+  "median_speedup_cfs_over_nest": 1.020038896020612,
+  "speedup_percent": 2.003889602061193,
+  "n_per_kernel": 3,
+  "source_csv": "/mnt/DISCL/home/ykumar/CS4352/nest-portable-test.y9dY4V3X/.try/run.206548.kQqZhIMx/results/measurements.csv",
+  "accelerator": "tcg",
+  "vcpus": 4
+}
